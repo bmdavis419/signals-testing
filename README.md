@@ -1,6 +1,6 @@
 ## signals testing
 
-this is created in response to a talk at react conf about the perf of signals vs react.
+this is created in response to a talk at react conf about the perf of signals vs react. see a live demo [here](https://signals-testing.vercel.app) (check the console logs for each example)
 
 **I WANT TO BE SUPER CLEAR: we do not have the implementation details of the test the speaker did, and I am in NO WAY implying that it was in bad faith, do not be a shit head about this. He did not say which framework he tested. My guess is that it was svelte based on the derived mentions, but I could be wrong.**
 
